@@ -1,0 +1,17 @@
+---
+scheduler:
+  cron: "@every 1m"
+  location: "Europe/Paris"
+  scripts_images: 
+      - image: "ossi98/nmap-nse"
+        command: ["sh", "-c", "nmap -sV --script /usr/share/nmap/scripts/nmap-vulners/ 127.0.0.1"]
+      #- image: "ossi98/nmap-nse"
+      #- image: "ossi98/nmap-nse"
+      #  command: ["sh", "-c", "nmap -sV --script /usr/share/nmap/scripts/nmap-vulners/ 127.0.0.1"]
+
+  address: ["127.0.0.1"]
+
+kafka:
+  bootstrap-server: "localhost:9092"
+  topic: "cyberbox-clientID"
+  partition: 0

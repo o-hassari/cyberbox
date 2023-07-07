@@ -1,0 +1,62 @@
+py consumer.py
+cyberbox-clientID
+0
+16
+☺@Starting Nmap 7.93 ( https://nmap.org ) at 2023-07-07 03:11 UTC
+☺+Nmap scan report for localhost (127.0.0.1)
+☺!Host is up (0.0000030s latency).
+☺GAll 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+☺)Not shown: 1000 closed tcp ports (reset)
+☺☺
+☺_Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+☺<Nmap done: 1 IP address (1 host up) scanned in 0.72 seconds
+
+cyberbox-clientID
+0
+17
+☺@Starting Nmap 7.93 ( https://nmap.org ) at 2023-07-07 03:15 UTC
+☺%Nmap scan report for 192.168.242.175
+☺▲Host is up (0.0063s latency).
+☺0Not shown: 993 filtered tcp ports (no-response)
+☺&PORT    STATE SERVICE         VERSION
+☺‼80/tcp  open  http
+☺↑| fingerprint-strings:
+☺1|   FourOhFourRequest, GetRequest, HTTPOptions:
+☺�|     HTTP/1.0 403 connecting to :80: connecting to <nil>:80: dial tcp :80: connectex: No connection could be made because the target machine actively refused it.
+☺↑|     Connection: close
+☺�|     connecting to :80: connecting to <nil>:80: dial tcp :80: connectex: No connection could be made because the target machine actively refused it.
+☺‼|   GenericLines:
+☺>|     HTTP/1.0 400 reading request: malformed HTTP request ""
+☺↑|     Connection: close
+☺1|     reading request: malformed HTTP request ""
+☺
+|   Help:
+☺B|     HTTP/1.0 400 reading request: malformed HTTP request "HELP"
+☺↑|     Connection: close
+☺5|     reading request: malformed HTTP request "HELP"
+☺↕|   RTSPRequest:
+☺F|     HTTP/1.0 400 reading request: malformed HTTP version "RTSP/1.0"
+☺↑|     Connection: close
+☺9|_    reading request: malformed HTTP version "RTSP/1.0"
+☺4135/tcp open  msrpc           Microsoft Windows RPC
+☺<139/tcp open  netbios-ssn     Microsoft Windows netbios-ssn
+☺§443/tcp open  https?
+☺∟445/tcp open  microsoft-ds?
+☺Q902/tcp open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+☺P912/tcp open  vmware-auth     VMware Authentication Daemon 1.0 (Uses VNC, SOAP)
+☺�1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+☺KSF-Port80-TCP:V=7.93%I=7%D=7/7%Time=64A78370%P=x86_64-pc-linux-gnu%r(GetRe
+☺KSF:quest,142,"HTTP/1\.0\x20403\x20connecting\x20to\x20:80:\x20connecting\x
+☺KSF:20to\x20<nil>:80:\x20dial\x20tcp\x20:80:\x20connectex:\x20No\x20connect
+☺KSF:nnecting\x20to\x20<nil>:80:\x20dial\x20tcp\x20:80:\x20connectex:\x20No\
+☺KSF:x20connection\x20could\x20be\x20made\x20because\x20the\x20target\x20mac
+☺KSF:hine\x20actively\x20refused\x20it\.")%r(GenericLines,78,"HTTP/1\.0\x204
+☺KSF:00\x20reading\x20request:\x20malformed\x20HTTP\x20request\x20\"\"\r\nCo
+☺KSF:nnection:\x20close\r\n\r\nreading\x20request:\x20malformed\x20HTTP\x20r
+☺KSF:equest\x20\"\"")%r(Help,80,"HTTP/1\.0\x20400\x20reading\x20request:\x20
+☺KSF:malformed\x20HTTP\x20request\x20\"HELP\"\r\nConnection:\x20close\r\n\r\
+☺GSF:nreading\x20request:\x20malformed\x20HTTP\x20request\x20\"HELP\"");
+☺9Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+☺☺
+☺_Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+☺>Nmap done: 1 IP address (1 host up) scanned in 130.71 seconds

@@ -4,6 +4,10 @@
 
 - [Documentation](Intro.md)
 
+## Architecture project
+
+![alt Architecture](./docs/Architecture.png)
+
 ## Maintainers
 
 - [Ossama HASSARI](https://gitlab.com/ossamahassari98)

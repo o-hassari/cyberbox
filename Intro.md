@@ -9,7 +9,7 @@ py -3 -m venv .venv
 Then activate the venv :
 ```bash
 # powershell
-.venv\Scripts\Activate.ps
+.venv\Scripts\Activate.ps1
 
 # command prompt
 .venv\Scripts\activate.bat

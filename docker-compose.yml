@@ -1,0 +1,41 @@
+version: '3'
+
+services:
+  zookeeper:
+    #image: wurstmeister/zookeeper
+    image: 'bitnami/zookeeper:latest'
+    ports:
+      - "2181:2181"
+
+    networks:
+      - net-kafka
+    environment:
+      - ALLOW_ANONYMOUS_LOGIN=yes
+  kafka:
+    container_name: kafka
+    image: wurstmeister/kafka
+    ports:
+      - "9092:9092"
+    networks:
+      - net-kafka
+    environment:
+      KAFKA_ADVERTISED_HOST_NAME: localhost
+      KAFKA_CREATE_TOPICS: "testnum-topic:1:1"
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    
+  orchestrator:
+    container_name: orchestrator
+    image: 'ossi98/orchestrator'
+    networks:
+      - net-kafka
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+    
+
+
+networks:
+  net-kafka:
+    external: true
