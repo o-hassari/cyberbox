@@ -10,7 +10,7 @@
 
 ## Maintainers
 
-- [Ossama HASSARI](https://gitlab.com/ossamahassari98)
+- [Ossama HASSARI](https://github.com/o-hassari)
 - Lyza MESSADENE
 - Denesh RAMA DOSS
 - Aalae EL SHARKAWY
